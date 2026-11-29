@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "id": "karate_LINUX_2",
+  "title": "karate_LINUX_2",
+  "version": "—",
+  "description": "Второй уровень практической серии Karate Linux. Здесь размещаются самостоятельные текстовые задания к главам книги 2, по тому же принципу, что и в книге 1 «Белый пояс».",
+  "subtitle": null,
+  "tags": [
+    "Git"
+  ],
+  "visibility": "public",
+  "publication": "publish_on_merge",
+  "public_private_approved": false,
+  "display_mode": "diagram",
+  "status": "Черновик — ожидает проверки",
+  "repo_url": "https://github.com/musikfed/karate_LINUX_2",
+  "screenshots": [],
+  "cover": "vitrine/generated/cover.svg",
+  "cover_type": "schematic-not-screenshot",
+  "screenshot_source": "not-available"
+}
